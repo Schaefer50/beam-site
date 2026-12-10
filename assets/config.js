@@ -6,12 +6,12 @@ window.BEAMOS_LINKS = {
   appStore: "",
   // The public TestFlight beta.
   testFlight: "https://testflight.apple.com/join/h7VmeSqz",
-  // The Discourse forum and its categories.
-  community: "",
-  announcements: "",
-  bugs: "",
-  suggestions: "",
-  general: "",
+  // The Discord server (one invite; it opens on #welcome, which links every channel).
+  community: "https://discord.gg/PyQ3FFFUe",
+  announcements: "https://discord.gg/PyQ3FFFUe",
+  bugs: "https://discord.gg/PyQ3FFFUe",
+  suggestions: "https://discord.gg/PyQ3FFFUe",
+  general: "https://discord.gg/PyQ3FFFUe",
 };
 
 document.addEventListener("DOMContentLoaded", () => {
