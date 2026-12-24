@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jellyfin player for Apple TV: Beam</title>
+<meta name="description" content="Watch your Jellyfin library on Apple TV with Beam. Sign in with Quick Connect, keep your favorites and watch progress, and get your server's Live TV. Free to start.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Beam">
+<meta property="og:title" content="A Jellyfin player for Apple TV">
+<meta property="og:description" content="Watch your Jellyfin library on Apple TV with Beam. Sign in with Quick Connect, keep your favorites and watch progress, and get your server's Live TV. Free to start.">
+<meta property="og:image" content="https://beamosapp.com/assets/shot-title-top.jpg">
+<meta property="og:url" content="https://beamosapp.com/jellyfin-apple-tv.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07080d">
+<link rel="canonical" href="https://beamosapp.com/jellyfin-apple-tv.html">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css?v=8">
+<script src="assets/config.js?v=3" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/icon.png" alt="">Beam</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#live-tv">Live TV</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#specs">Specs</a>
+      <a href="index.html#community">Community</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <a class="btn btn-primary btn-small" data-link="appStore" data-soon-text="Coming soon">Get Beam</a>
+  </div>
+</header>
+
+<main class="page">
+  <p class="eyebrow">Jellyfin on Apple TV</p>
+  <h1>A Jellyfin player for Apple TV</h1>
+  <p class="lede">Beam is a native Apple TV app that plays your own Jellyfin library: movies, shows, music and Live TV. It's free with one server, and it runs on iPhone and iPad too.</p>
+  <div class="hero-actions" style="justify-content:flex-start;margin-top:28px">
+    <a class="btn btn-primary" data-link="community" data-soon-text="Discord opening soon">Join the Discord</a>
+    <a class="btn btn-ghost" data-link="testFlight" data-soon-text="Beta closed">Try the free beta</a>
+  </div>
+  <img src="assets/shot-title-top.jpg" width="1920" height="870" alt="A movie's page in Beam on Apple TV, with ratings, a description and buttons for Play, Watch Together, Trailer, Watchlist and Mark Watched" style="margin-top:40px;border-radius:14px">
+
+  <h2>Set up Jellyfin on your Apple TV</h2>
+  <ol>
+    <li>Install Beam on your Apple TV (tvOS 18 or later) and choose Jellyfin.</li>
+    <li>Type your server's address, like <strong>192.168.1.20:8096</strong>, or the web address you use away from home.</li>
+    <li>Choose <strong>Use Quick Connect</strong> and approve the code on a phone or computer that's already signed in. Or type your username and password.</li>
+  </ol>
+  <p>If your server uses its own self-signed certificate, Beam shows you the fingerprint and asks before trusting it.</p>
+
+  <h2>What works with Jellyfin</h2>
+  <ul>
+    <li><strong>Watch progress goes both ways.</strong> Stop on the Apple TV and pick up in any other Jellyfin app. The next episode shows up in Continue Watching.</li>
+    <li><strong>Your Favorites are your Watchlist.</strong> Add something in Beam and it's a favorite in Jellyfin too.</li>
+    <li><strong>Collections, music and playlists</strong> come straight from your server.</li>
+    <li><strong>Preview pictures while you scrub</strong>, once your server has made its trickplay images.</li>
+    <li><strong>Live TV from your server</strong> appears in Beam's guide, beside any other channels you have. Beam includes no channels of its own.</li>
+    <li><strong>Everyone gets their own sign-in.</strong> "Who's watching?" switches between Jellyfin users without typing a password again. More than one profile needs Beam Pro.</li>
+  </ul>
+
+  <h2>Will my server have to transcode?</h2>
+  <p>That depends on the file and on which version of Beam you use.</p>
+  <table class="specs" style="margin-top:20px">
+    <tr><th scope="row">Beam, free</th><td>Plays your whole library. Files Apple TV can open, such as most MP4s, play directly. Your server converts the rest, including MKV files.</td></tr>
+    <tr><th scope="row">Beam Pro</th><td>Beam's own engine plays MKV files as they are, with Dolby Vision (including profile 7, converted on the fly) and lossless TrueHD and DTS-HD MA up to 7.1. Your server mostly just sends the file.</td></tr>
+  </table>
+  <p>Beam Pro is $3.99 a month, or $34.99 a year with a free first week. <a href="index.html#pricing">See everything it adds</a>.</p>
+
+  <h2>What doesn't work yet</h2>
+  <ul>
+    <li>Beam can't find your server by itself, so you type the address once.</li>
+    <li>Single sign-on (SSO) isn't supported. Use Quick Connect or a password.</li>
+    <li>Live TV from Jellyfin is always converted by your server, because Apple TV can't open many broadcast formats.</li>
+  </ul>
+
+  <h2>Questions</h2>
+  <div class="faq" style="margin-top:16px">
+    <details><summary>Is Beam made by Jellyfin?</summary><p>No. Beam is an independent app by one developer. It connects to a Jellyfin server you already run. Jellyfin's own project makes the server and its official apps.</p></details>
+    <details><summary>Can I use Jellyfin and Plex together?</summary><p>Yes, with Beam Pro. Your Jellyfin, Plex and Emby servers share one Home, one Library and one Search. The free version connects to one server.</p></details>
+    <details><summary>Can I watch away from home?</summary><p>Yes, if your Jellyfin server can be reached from outside your home. If the address isn't encrypted, Beam warns you before it sends your password.</p></details>
+    <details><summary>Does Beam collect anything about my library?</summary><p>No. There are no ads, no analytics and no tracking. Your Apple TV talks to your server, not to us. Read the <a href="privacy.html">privacy policy</a>.</p></details>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Logan Schaefer. Plex, Jellyfin, Emby and Apple TV are trademarks of their owners; Beam isn't affiliated with them.</span>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a data-link="community" data-soon-text="Discord (soon)">Discord</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
