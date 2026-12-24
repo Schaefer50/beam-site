@@ -49,7 +49,7 @@
   <h2>Set up Jellyfin on your Apple TV</h2>
   <ol>
     <li>Install Beam on your Apple TV (tvOS 18 or later) and choose Jellyfin.</li>
-    <li>Type your server's address, like <strong>192.168.1.20:8096</strong>, or the web address you use away from home.</li>
+    <li>Type your server's address once, like <strong>192.168.1.20:8096</strong>, or the web address you use away from home.</li>
     <li>Choose <strong>Use Quick Connect</strong> and approve the code on a phone or computer that's already signed in. Or type your username and password.</li>
   </ol>
   <p>If your server uses its own self-signed certificate, Beam shows you the fingerprint and asks before trusting it.</p>
@@ -70,18 +70,13 @@
     <tr><th scope="row">Beam, free</th><td>Plays your whole library. Files Apple TV can open, such as most MP4s, play directly. Your server converts the rest, including MKV files.</td></tr>
     <tr><th scope="row">Beam Pro</th><td>Beam's own engine plays MKV files as they are, with Dolby Vision (including profile 7, converted on the fly) and lossless TrueHD and DTS-HD MA up to 7.1. Your server mostly just sends the file.</td></tr>
   </table>
+  <p>Live TV goes through your server's converter in both versions, because many channels are broadcast in formats Apple TV can't open.</p>
   <p>Beam Pro is $3.99 a month, or $34.99 a year with a free first week. <a href="index.html#pricing">See everything it adds</a>.</p>
-
-  <h2>What doesn't work yet</h2>
-  <ul>
-    <li>Beam can't find your server by itself, so you type the address once.</li>
-    <li>Single sign-on (SSO) isn't supported. Use Quick Connect or a password.</li>
-    <li>Live TV from Jellyfin is always converted by your server, because Apple TV can't open many broadcast formats.</li>
-  </ul>
 
   <h2>Questions</h2>
   <div class="faq" style="margin-top:16px">
     <details><summary>Is Beam made by Jellyfin?</summary><p>No. Beam is an independent app by one developer. It connects to a Jellyfin server you already run. Jellyfin's own project makes the server and its official apps.</p></details>
+    <details><summary>How do I sign in if my server uses SSO?</summary><p>Use Quick Connect. Beam shows a code, and you approve it on a phone or computer where you're already signed in to Jellyfin.</p></details>
     <details><summary>Can I use Jellyfin and Plex together?</summary><p>Yes, with Beam Pro. Your Jellyfin, Plex and Emby servers share one Home, one Library and one Search. The free version connects to one server.</p></details>
     <details><summary>Can I watch away from home?</summary><p>Yes, if your Jellyfin server can be reached from outside your home. If the address isn't encrypted, Beam warns you before it sends your password.</p></details>
     <details><summary>Does Beam collect anything about my library?</summary><p>No. There are no ads, no analytics and no tracking. Your Apple TV talks to your server, not to us. Read the <a href="privacy.html">privacy policy</a>.</p></details>
