@@ -7,11 +7,11 @@ window.BEAMOS_LINKS = {
   // The public TestFlight beta.
   testFlight: "https://testflight.apple.com/join/h7VmeSqz",
   // The Discord server (one invite; it opens on #welcome, which links every channel).
-  community: "https://discord.gg/PyQ3FFFUe",
-  announcements: "https://discord.gg/PyQ3FFFUe",
-  bugs: "https://discord.gg/PyQ3FFFUe",
-  suggestions: "https://discord.gg/PyQ3FFFUe",
-  general: "https://discord.gg/PyQ3FFFUe",
+  community: "https://discord.gg/WhHEwfcWh4",
+  announcements: "https://discord.gg/WhHEwfcWh4",
+  bugs: "https://discord.gg/WhHEwfcWh4",
+  suggestions: "https://discord.gg/WhHEwfcWh4",
+  general: "https://discord.gg/WhHEwfcWh4",
 };
 
 document.addEventListener("DOMContentLoaded", () => {
