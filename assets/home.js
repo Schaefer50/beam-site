@@ -50,7 +50,8 @@
     const label = () => buttons.forEach((b) => { b.textContent = wanted ? "Pause" : "Play"; });
     const apply = () => { if (wanted && seen) video.play().catch(() => { wanted = false; label(); }); else video.pause(); label(); };
     buttons.forEach((b) => { b.onclick = () => { wanted = !wanted; apply(); }; });
-    new IntersectionObserver(([e]) => { seen = e.isIntersecting; apply(); }, { threshold: 0.2 }).observe(area);
+    // Wait for the page, so the videos don't slow down its first picture on a phone.
+    addEventListener("load", () => new IntersectionObserver(([e]) => { seen = e.isIntersecting; apply(); }, { threshold: 0.2 }).observe(area));
     label();
   }
 

@@ -15,9 +15,10 @@
 <meta name="theme-color" content="#07080d">
 <link rel="canonical" href="https://beamosapp.com/">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
+<link rel="preload" as="image" href="assets/multiview.jpg" fetchpriority="high">
 <link rel="stylesheet" href="assets/home.css?v=1">
-<script src="assets/config.js?v=3" defer></script>
-<script src="assets/home.js?v=1" defer></script>
+<script src="assets/config.js?v=4" defer></script>
+<script src="assets/home.js?v=2" defer></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","name":"Beam","alternateName":["BeamOS","beamosapp.com"],"url":"https://beamosapp.com/"},
@@ -49,7 +50,7 @@
     <h1>Your library,<br>in its best light.</h1>
     <div class="demo tv" id="demo">
       <div class="tv-set"><div class="screen">
-        <video id="mv" src="assets/multiview.mp4" poster="assets/multiview.jpg" width="1600" height="900" muted loop playsinline preload="metadata" aria-label="Simulated Beam Multiview: three animated films, Charge, Singularity and Sprite Fright, beside a soccer match."></video>
+        <video id="mv" src="assets/multiview.mp4" poster="assets/multiview.jpg" width="1600" height="900" muted loop playsinline preload="none" aria-label="Simulated Beam Multiview: three animated films, Charge, Singularity and Sprite Fright, beside a soccer match."></video>
         <div class="tiles" role="group" aria-label="Choose which picture you hear"></div>
       </div></div>
       <div class="tv-stand" aria-hidden="true"><i></i><b></b><i></i></div>
@@ -57,7 +58,7 @@
     <div class="hero-side">
       <p class="lede">Beam is an Apple TV app for your Plex, Jellyfin and Emby libraries and your Live TV. It runs on iPhone and iPad too.</p>
       <div class="actions">
-        <a class="btn btn-amber if-live" href="https://testflight.apple.com/join/h7VmeSqz" data-link="appStore">Get Beam</a>
+        <a class="btn btn-amber if-live soon" href="https://testflight.apple.com/join/h7VmeSqz" data-link="appStore">Get Beam</a>
         <a class="btn btn-amber" href="https://discord.gg/WhHEwfcWh4" data-link="community">Join the Discord</a>
         <a class="btn btn-line" href="https://testflight.apple.com/join/h7VmeSqz" data-link="testFlight">Try the free beta</a>
       </div>
@@ -152,7 +153,7 @@
     <div class="rooms">
       <figure class="room big"><div class="tv-set"><canvas width="960" height="540" role="img" aria-label="Sprite Fright playing on the living room TV"></canvas></div><div class="tv-stand" aria-hidden="true"><i></i><b></b><i></i></div><figcaption><span>Living Room</span><button class="play" type="button" aria-label="Play or pause from the living room">Play</button></figcaption></figure>
       <figure class="room"><div class="tv-set"><canvas width="960" height="540" role="img" aria-label="The same moment of Sprite Fright on the bedroom TV"></canvas></div><div class="tv-stand" aria-hidden="true"><i></i><b></b><i></i></div><figcaption><span>Bedroom</span><button class="play" type="button" aria-label="Play or pause from the bedroom">Play</button></figcaption></figure>
-      <video id="join-v" src="assets/join.mp4" muted loop playsinline preload="metadata" tabindex="-1" aria-hidden="true"></video>
+      <video id="join-v" src="assets/join.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
     </div>
     <div class="notes">
       <p><b>Apple TV only, with <span class="pro">Beam Pro</span>.</b> Both need the same home network and the same iCloud account. New in the TestFlight beta. <a href="support.html#join">How to join another Apple TV</a></p>
@@ -244,7 +245,7 @@
       </div>
     </div>
     <div class="actions">
-      <a class="btn btn-amber if-live" href="https://testflight.apple.com/join/h7VmeSqz" data-link="appStore">Get Beam</a>
+      <a class="btn btn-amber if-live soon" href="https://testflight.apple.com/join/h7VmeSqz" data-link="appStore">Get Beam</a>
       <a class="btn btn-line" href="https://testflight.apple.com/join/h7VmeSqz" data-link="testFlight">Try the free beta</a>
     </div>
     <p class="fine">The yearly plan costs 27% less than paying monthly. US prices; the App Store shows yours in your own currency. Subscriptions renew automatically until you cancel in Settings › Users and Accounts on your Apple TV. Purchases are made through the App Store.</p>
@@ -282,7 +283,7 @@
     <h2>Help shape Beam.</h2>
     <p class="lede">Beam is made by one developer. Join the Discord to report a problem, suggest a feature or talk about your setup, and try new versions first in the free beta.</p>
     <div class="actions">
-      <a class="btn btn-dark if-live" href="https://testflight.apple.com/join/h7VmeSqz" data-link="appStore">Get Beam</a>
+      <a class="btn btn-dark if-live soon" href="https://testflight.apple.com/join/h7VmeSqz" data-link="appStore">Get Beam</a>
       <a class="btn btn-dark" href="https://discord.gg/WhHEwfcWh4" data-link="community">Join the Discord</a>
       <a class="btn btn-dark-line" href="https://testflight.apple.com/join/h7VmeSqz" data-link="testFlight">Try the free beta</a>
     </div>

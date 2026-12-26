@@ -20,6 +20,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const url = links[el.dataset.link];
     if (url) {
       el.href = url;
+      el.classList.remove("soon");
       if (/^https?:/.test(url)) el.rel = "noopener";
     } else {
       el.removeAttribute("href");
