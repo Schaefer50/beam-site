@@ -9,13 +9,13 @@
 <meta property="og:site_name" content="Beam">
 <meta property="og:title" content="Multiview on Apple TV, with your own channels and movies">
 <meta property="og:description" content="Watch up to four live channels at once on Apple TV, or a movie beside the game, from Plex, Jellyfin, Emby or your own provider. Part of Beam Pro.">
-<meta property="og:image" content="https://beamosapp.com/assets/shot-title.jpg">
+<meta property="og:image" content="https://beamosapp.com/assets/multiview.jpg">
 <meta property="og:url" content="https://beamosapp.com/multiview-apple-tv.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07080d">
 <link rel="canonical" href="https://beamosapp.com/multiview-apple-tv.html">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
-<link rel="stylesheet" href="assets/site.css?v=10">
+<link rel="stylesheet" href="assets/site.css?v=11">
 <script src="assets/config.js?v=3" defer></script>
 </head>
 <body>
@@ -44,13 +44,16 @@
     <a class="btn btn-primary" data-link="community" data-soon-text="Discord opening soon">Join the Discord</a>
     <a class="btn btn-ghost" data-link="testFlight" data-soon-text="Beta closed">Try the free beta</a>
   </div>
-  <div class="mv" style="margin-top:40px" role="img" aria-label="Illustration of Multiview: a black-and-white movie fills the screen while two live channels play in small tiles in the corner.">
-    <img src="assets/shot-film.jpg" width="2400" height="1350" alt="">
-    <div class="mv-stack">
-      <div class="mv-tile p6"><span class="mv-live">LIVE</span><b>Northside Sports</b><small>Championship Final</small></div>
-      <div class="mv-tile p1"><span class="mv-live">LIVE</span><b>Harbor News</b><small>Evening Report</small></div>
-    </div>
-    <span class="mv-audio">🔊 Movie</span>
+  <div class="tv-frame">
+    <div class="tv-set"><div class="mv" role="img" aria-label="Illustration of Multiview on a TV: an animated film fills the screen while two live channels play in small tiles in the corner.">
+      <img src="assets/film-charge.jpg" width="1600" height="900" alt="">
+      <div class="mv-stack">
+        <div class="mv-tile" style="background:linear-gradient(transparent 40%,rgba(0,0,0,.75)),url(assets/match.jpg) center/cover"><span class="mv-live">LIVE</span><b>Northside Sports</b><small>Championship Final</small></div>
+        <div class="mv-tile p1"><span class="mv-live">LIVE</span><b>Harbor News</b><small>Evening Report</small></div>
+      </div>
+      <span class="mv-audio">🔊 Movie</span>
+    </div></div>
+    <div class="tv-stand" aria-hidden="true"><i></i><b></b><i></i></div>
   </div>
   <p class="small">Illustration. Beam includes no channels. You bring your own.</p>
 
@@ -109,6 +112,7 @@
       <a href="privacy.html">Privacy</a>
       <a data-link="community" data-soon-text="Discord (soon)">Discord</a>
     </nav>
+    <p class="credits">Clips from <a href="https://studio.blender.org/projects/charge/">Charge</a>, <a href="https://studio.blender.org/projects/singularity/">Singularity</a> and <a href="https://studio.blender.org/projects/sprite-fright/">Sprite Fright</a>: (CC) Blender Foundation | studio.blender.org, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and recolored. They don’t endorse Beam.</p>
   </div>
 </footer>
 </body>

@@ -9,13 +9,13 @@
 <meta property="og:site_name" content="Beam">
 <meta property="og:title" content="A Jellyfin player for Apple TV">
 <meta property="og:description" content="Watch your Jellyfin library on Apple TV with Beam. Sign in with Quick Connect, keep your favorites and watch progress, and get your server's Live TV. Free to start.">
-<meta property="og:image" content="https://beamosapp.com/assets/shot-title-top.jpg">
+<meta property="og:image" content="https://beamosapp.com/assets/shot-charge-jellyfin.jpg">
 <meta property="og:url" content="https://beamosapp.com/jellyfin-apple-tv.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07080d">
 <link rel="canonical" href="https://beamosapp.com/jellyfin-apple-tv.html">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
-<link rel="stylesheet" href="assets/site.css?v=10">
+<link rel="stylesheet" href="assets/site.css?v=11">
 <script src="assets/config.js?v=3" defer></script>
 </head>
 <body>
@@ -44,7 +44,11 @@
     <a class="btn btn-primary" data-link="community" data-soon-text="Discord opening soon">Join the Discord</a>
     <a class="btn btn-ghost" data-link="testFlight" data-soon-text="Beta closed">Try the free beta</a>
   </div>
-  <img src="assets/shot-title-top.jpg" width="1920" height="870" alt="A movie's page in Beam on Apple TV, with ratings, a description and buttons for Play, Watch Together, Trailer, Watchlist and Mark Watched" style="margin-top:40px;border-radius:14px">
+  <div class="tv-frame">
+    <div class="tv-set"><img src="assets/shot-charge-jellyfin.jpg" width="1920" height="1080" alt="Simulated page for the film Charge in Beam on Apple TV, with a description, a version marked Direct Play and buttons for Play, Watch Together, Watchlist and Mark Watched"></div>
+    <div class="tv-stand" aria-hidden="true"><i></i><b></b><i></i></div>
+  </div>
+  <p class="small">Simulated screen. Beam comes with no movies or shows.</p>
 
   <h2>Set up Jellyfin on your Apple TV</h2>
   <ol>
@@ -91,6 +95,7 @@
       <a href="privacy.html">Privacy</a>
       <a data-link="community" data-soon-text="Discord (soon)">Discord</a>
     </nav>
+    <p class="credits">Clips from <a href="https://studio.blender.org/projects/charge/">Charge</a>: (CC) Blender Foundation | studio.blender.org, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and recolored. They don’t endorse Beam.</p>
   </div>
 </footer>
 </body>
