@@ -37,7 +37,6 @@ h3 { font-size: clamp(1.45rem, 2.2vw, 2rem); font-weight: 700; }
 .btn-line { border-color: #767a85; color: var(--text); } .btn-line:hover { border-color: var(--text); color: var(--text); }
 .btn-dark { background: var(--on-amber); color: #fff; } .btn-dark:hover { background: #000; color: #fff; }
 .btn-dark-line { border-color: var(--on-amber); color: var(--on-amber); } .btn-dark-line:hover { background: #ffe7c2; color: var(--on-amber); }
-.if-live.soon { display: none; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .play { font: inherit; font-weight: 650; color: var(--text); background: var(--line); border: 0; border-radius: 10px; min-height: 44px; min-width: 84px; padding: 0 18px; cursor: pointer; }
 .play:hover { background: #343947; }
@@ -52,7 +51,7 @@ section > .fine { max-width: 1360px; padding-right: 25%; }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, 23%); gap: clamp(18px, 2vw, 30px) var(--gap); max-width: calc(1360px + 2 * var(--pad)); margin: 0 auto; padding-top: clamp(20px, 2.4vw, 40px); padding-bottom: clamp(56px, 6vw, 90px); }
 .hero > * { margin: 0; max-width: none; }
 .hero h1 { grid-column: 1 / -1; }
-.hero-side { align-self: end; display: grid; gap: 24px; }
+.hero-side { align-self: start; display: grid; gap: 24px; }
 .hero-side .actions { flex-direction: column; }
 .screen { position: relative; background: #000; }
 .screen video, .screen img { width: 100%; }
