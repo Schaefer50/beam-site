@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plex TrueHD and DTS-HD MA on Apple TV: Beam</title>
+<meta name="description" content="Plex converting TrueHD or DTS-HD MA on your Apple TV? See why it happens, how to check, and how Beam Pro plays the original file with lossless sound.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Beam">
+<meta property="og:title" content="Why Plex converts TrueHD on Apple TV, and how to stop it">
+<meta property="og:description" content="Plex converting TrueHD or DTS-HD MA on your Apple TV? See why it happens, how to check, and how Beam Pro plays the original file with lossless sound.">
+<meta property="og:image" content="https://beamosapp.com/assets/shot-title-top.jpg">
+<meta property="og:url" content="https://beamosapp.com/plex-truehd-apple-tv.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07080d">
+<link rel="canonical" href="https://beamosapp.com/plex-truehd-apple-tv.html">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css?v=8">
+<script src="assets/config.js?v=3" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/icon.png" alt="">Beam</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#live-tv">Live TV</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#specs">Specs</a>
+      <a href="index.html#community">Community</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <a class="btn btn-primary btn-small" data-link="appStore" data-soon-text="Coming soon">Get Beam</a>
+  </div>
+</header>
+
+<main class="page">
+  <p class="eyebrow">Plex, TrueHD and DTS-HD MA on Apple TV</p>
+  <h1>Why Plex converts TrueHD on Apple&nbsp;TV, and how to stop it</h1>
+  <p class="lede">Your movie has a lossless soundtrack, but your Plex server converts it before it reaches the TV. That happens when the app hands the file to Apple's own video player, which can't open TrueHD or DTS. An app that decodes the sound itself doesn't need the server to convert it. Beam does that with Beam Pro.</p>
+  <div class="hero-actions" style="justify-content:flex-start;margin-top:28px">
+    <a class="btn btn-primary" data-link="community" data-soon-text="Discord opening soon">Join the Discord</a>
+    <a class="btn btn-ghost" data-link="testFlight" data-soon-text="Beta closed">Try the free beta</a>
+  </div>
+
+  <h2>First, check what your server is doing</h2>
+  <ol>
+    <li>Play the movie, then open the dashboard in Plex on a computer.</li>
+    <li>Look at the <strong>Audio</strong> line. If it says <strong>Transcode</strong>, the server is converting the sound. The video can still say Direct Stream or Direct Play.</li>
+    <li>See if the file has a second soundtrack in Dolby Digital (AC3) or Dolby Digital Plus (EAC3). Apple TV can open those, so choosing one often stops the conversion. The sound is compressed, but it's still surround.</li>
+  </ol>
+
+  <h2>What Beam does, free and Pro</h2>
+  <div style="overflow-x:auto">
+  <table class="specs" style="margin-top:20px">
+    <tr><th scope="col">What you play</th><th scope="col">Beam, free</th><th scope="col">Beam Pro</th></tr>
+    <tr><th scope="row">MKV with TrueHD or DTS-HD MA</th><td>Your server converts it</td><td>Direct Play, with the sound decoded on your Apple TV to lossless PCM, up to 7.1</td></tr>
+    <tr><th scope="row">MP4 that Apple TV can open</th><td>Direct Play</td><td>Direct Play</td></tr>
+    <tr><th scope="row">Dolby Vision profile 7 (UHD Blu-ray)</th><td>Plays without Dolby Vision</td><td>Converted to profile 8.1 on your Apple TV as it plays. The extra enhancement layer isn't used.</td></tr>
+    <tr><th scope="row">HDR10, HDR10+ and HLG</th><td>Yes</td><td>Yes</td></tr>
+    <tr><th scope="row">Several things at once (Multiview)</th><td>No</td><td>Up to four, live channels or your own movies</td></tr>
+    <tr><th scope="row">Listen on iPhone</th><td>No</td><td>Hear another Multiview tile through your iPhone's headphones, on the same Wi-Fi</td></tr>
+  </table>
+  </div>
+  <p>Beam Pro is $3.99 a month, or $34.99 a year with a free first week. <a href="index.html#pricing">See everything it adds</a>.</p>
+
+  <h2>What your receiver will show</h2>
+  <p>Beam sends PCM, so your receiver or soundbar says PCM or Multichannel instead of Dolby TrueHD or DTS-HD. That's expected. TrueHD and DTS-HD MA are ways of packing PCM without losing any of it, and Beam unpacks it before it leaves the Apple TV.</p>
+  <ul>
+    <li><strong>Hearing only stereo?</strong> Check the cable path. If your Apple TV is plugged into the TV, the TV has to pass the sound on, and 5.1 or 7.1 PCM needs eARC. Regular ARC and optical carry PCM in stereo only. Plugging the Apple TV into the receiver avoids this.</li>
+    <li><strong>Want to be sure?</strong> While a movie plays in Beam, turn on Playback Stats in the player's Video menu. It shows how the file is playing and how many channels are going out.</li>
+  </ul>
+
+  <h2>Questions</h2>
+  <div class="faq" style="margin-top:16px">
+    <details><summary>Does Beam support Dolby Atmos or DTS:X from these tracks?</summary><p>Plan on lossless surround up to 7.1. A track labeled TrueHD Atmos or DTS:X plays, but we don't promise the height channels.</p></details>
+    <details><summary>Is that the same as passthrough?</summary><p>No. Passthrough sends the packed soundtrack to your receiver, and the receiver unpacks it. Beam unpacks it on the Apple TV and sends the result.</p></details>
+    <details><summary>Will my server still have to do anything?</summary><p>With Beam Pro, it mostly just sends the file. Your network has to keep up, because a UHD Blu-ray file can be very large.</p></details>
+    <details><summary>Do I have to change my files?</summary><p>No. Beam plays the files you already have in Plex and doesn't change them.</p></details>
+    <details><summary>Does this work with Jellyfin and Emby too?</summary><p>Yes, the same way. Here's more about <a href="jellyfin-apple-tv.html">Jellyfin</a> and <a href="emby-apple-tv.html">Emby</a> on Apple TV.</p></details>
+    <details><summary>Which Apple TV do I need?</summary><p>One with tvOS 18 or later. Dolby Vision needs an Apple TV 4K and a TV that supports it.</p></details>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Logan Schaefer. Plex, Jellyfin, Emby and Apple TV are trademarks of their owners; Beam isn't affiliated with them.</span>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a data-link="community" data-soon-text="Discord (soon)">Discord</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
