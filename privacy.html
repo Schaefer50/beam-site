@@ -13,7 +13,7 @@
 <main>
 <p class="back"><a href="./">Beam</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective 26 December 2026</p>
+<p class="meta">Effective 27 December 2026</p>
 
 <p>Beam is an app for Apple TV, iPhone and iPad. It plays media from servers and services you already use: Plex, Jellyfin, Emby and your own IPTV subscription. This policy explains what information Beam handles and where it goes.</p>
 
@@ -51,10 +51,18 @@
 <p>If you're signed in to iCloud, the following sync to your other Apple TVs and iOS devices on the same Apple ID through your own iCloud account:</p>
 <ul>
 <li>some settings;</li>
-<li>your Live TV, Jellyfin/Emby, OpenSubtitles and Overseerr/Jellyseerr sign-ins;</li>
-<li>your Plex sign-in, encrypted in your iCloud's private storage so that a new Apple TV can set itself up. We can't read it. If you turn on Apple's Advanced Data Protection, it's end-to-end encrypted, so Apple can't read it either. The new Apple TV uses it once to approve its own Plex sign-in.</li>
+<li>your Live TV, Jellyfin/Emby and OpenSubtitles sign-ins, the people you've added from your Jellyfin/Emby servers, and your Beam PINs;</li>
+<li>your Plex sign-in, saved separately so that a new Apple TV can set itself up. The new Apple TV uses it once to approve its own Plex sign-in. If you add other Plex accounts, their sign-ins are saved too.</li>
 </ul>
-<p>This uses iCloud Keychain and iCloud key-value storage, so you don't have to sign in again on each device. A consequence is that signing out of one of those services on one device signs it out on all of them. We can't read your iCloud data. To turn this off, turn off iCloud for Beam in your device's settings.</p>
+<p>How they're kept:</p>
+<ul>
+<li>Sign-ins and Beam PINs are encrypted in your iCloud's private storage. We can't read them. If you turn on Apple's Advanced Data Protection, they're end-to-end encrypted, so Apple can't read them either.</li>
+<li>On iPhone and iPad, sign-ins are also kept in iCloud Keychain. That includes Overseerr/Jellyseerr, which an Apple TV keeps only for itself.</li>
+<li>Settings use iCloud key-value storage. Earlier versions of Beam kept a copy of some sign-ins there too. Beam moves those copies to the encrypted storage and deletes them the first time it syncs.</li>
+</ul>
+<p>Signing out of your Live TV provider on one device signs it out on your others.</p>
+<p>To stop one device sharing its Live TV, Jellyfin/Emby and OpenSubtitles sign-ins through the encrypted storage, turn off Sign-Ins under iCloud Sync in Beam's settings on that device. This doesn't cover the saved Plex sign-in or iCloud Keychain. To stop Beam using its iCloud storage at all, turn off iCloud for Beam in your device's settings. Neither one deletes what's already in iCloud.</p>
+<p><strong>Household Sharing:</strong> if you invite someone from Beam on iPhone or iPad, the people in your household, their Beam permissions and their Beam PINs are saved in your iCloud and shared with the people you invite. They can't change them. Your server sign-ins aren't shared this way.</p>
 
 <h2>Services you connect</h2>
 <p>When you browse or play, Beam talks directly from your device to the services you've connected:</p>
