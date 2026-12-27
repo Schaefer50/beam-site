@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Subtitles Make Your Server Transcode on Apple TV | Beam</title>
+<meta name="description" content="Picture subtitles from disc rips get painted into the video by your server, which re-encodes the whole film. How to tell, what to change, and what Beam does.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Beam">
+<meta property="og:title" content="Why subtitles make your server transcode on Apple TV">
+<meta property="og:description" content="Picture subtitles from disc rips get painted into the video by your server, which re-encodes the whole film. How to tell, what to change, and what Beam does.">
+<meta property="og:image" content="https://beamosapp.com/assets/shot-charge.jpg">
+<meta property="og:url" content="https://beamosapp.com/subtitles-apple-tv.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07080d">
+<link rel="canonical" href="https://beamosapp.com/subtitles-apple-tv.html">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css?v=11">
+<script src="assets/config.js?v=3" defer></script>
+<style>.specs td { padding-right: 16px; }</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Why subtitles make your server transcode on Apple TV", "description": "Picture subtitles from disc rips get painted into the video by your server, which re-encodes the whole film. How to tell, what to change, and what Beam does.", "url": "https://beamosapp.com/subtitles-apple-tv.html", "image": "https://beamosapp.com/assets/shot-charge.jpg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "Beam", "url": "https://beamosapp.com/"}, "publisher": {"@type": "Organization", "name": "Beam", "url": "https://beamosapp.com/"}}</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="assets/icon.png" alt="">Beam</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/#live-tv">Live TV</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#specs">Specs</a>
+      <a href="/#community">Community</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <a class="btn btn-primary btn-small" href="https://discord.gg/WhHEwfcWh4" data-link="community">Join the Discord</a>
+  </div>
+</header>
+
+<main class="page">
+  <p class="eyebrow">Subtitles and server transcoding</p>
+  <h1>Why subtitles make your server transcode on Apple&nbsp;TV</h1>
+  <p class="lede">Plain text subtitles travel as text, and the video is left alone. Picture subtitles from Blu-ray and DVD rips are frames of artwork, so your server paints them onto the film and re-encodes the whole thing while you watch. You can switch to a text track, change the burn-in setting in your player, or use a player that draws the subtitles on the Apple TV itself.</p>
+  <div class="hero-actions" style="justify-content:flex-start;margin-top:28px">
+    <a class="btn btn-primary" href="https://discord.gg/WhHEwfcWh4" data-link="community">Join the Discord</a>
+    <a class="btn btn-ghost" href="https://testflight.apple.com/join/h7VmeSqz" data-link="testFlight">Try the free beta</a>
+  </div>
+  <p class="hero-note">Beam is in public beta. Get it free through TestFlight.</p>
+
+  <h2>Which subtitles cause it</h2>
+  <p>The format inside your file decides what happens, which is why one movie transcodes and the next one doesn't.</p>
+  <div style="overflow-x:auto">
+  <table class="specs" style="margin-top:20px">
+    <tr><th scope="col">Format</th><th scope="col">What it is</th><th scope="col">Burned into the picture?</th></tr>
+    <tr><th scope="row">SRT, WebVTT</th><td>Plain text with timings, often a separate file beside the movie</td><td>No. It goes to your Apple TV as text.</td></tr>
+    <tr><th scope="row">MP4 timed text</th><td>Text subtitles stored inside an MP4</td><td>No.</td></tr>
+    <tr><th scope="row">ASS, SSA</th><td>Text with fonts, positions and effects, common on anime releases</td><td>Sometimes. Plex burns in complex ASS and SSA on its Automatic setting.</td></tr>
+    <tr><th scope="row">PGS</th><td>Pictures of the subtitles, taken straight from a Blu-ray</td><td>Yes, unless your player can draw them itself.</td></tr>
+    <tr><th scope="row">VobSub, SUB/IDX</th><td>The same idea, from a DVD</td><td>Yes, unless your player can draw them itself.</td></tr>
+  </table>
+  </div>
+  <p>Jellyfin's own documentation calls burning in the heaviest kind of transcoding, because the server encodes the video and lays the subtitle layer over it at the same time. See <a href="https://jellyfin.org/docs/general/clients/codec-support/">Jellyfin's codec support page</a> and <a href="https://support.plex.tv/articles/settings-plex-for-apple-tv/">Plex's Burn Subtitles setting</a>.</p>
+
+  <h2>How to tell it's happening</h2>
+  <ol>
+    <li>Start the movie with subtitles on and open your server's activity or dashboard page.</li>
+    <li>Look at the video line. <strong>Transcode</strong> there means the server is re-encoding the picture.</li>
+    <li>Turn the subtitles off and play the same movie again. If the video line now says Direct Play, the subtitles were the reason.</li>
+  </ol>
+  <p>People hit the other symptoms too: playback that <a href="https://forums.plex.tv/t/apple-tv-playback-stalls-permanently-mid-episode-when-subtitles-are-burned-in/941385">stalls a minute in and never recovers</a>, a server fan that won't settle, and stuttering on anything 4K.</p>
+
+  <h2>Three things to try</h2>
+  <ol>
+    <li><strong>Pick a text track.</strong> Many rips carry an SRT next to the file or an SRT track inside the MKV alongside the PGS one. Choosing it is usually enough.</li>
+    <li><strong>Change the burn-in setting.</strong> In Plex for Apple TV it's called Burn Subtitles, and it has three options: Always, Automatic and Only image formats. Automatic is the default, and it burns in complex ASS and SSA as well as the picture formats. <a href="https://support.plex.tv/articles/settings-plex-for-apple-tv/">Plex's own settings page lists all three</a>.</li>
+    <li><strong>Use a player that draws picture subtitles on the Apple TV.</strong> Then your server has nothing to re-encode, and your subtitle style still works.</li>
+  </ol>
+
+  <h2>Why your subtitle style stops working</h2>
+  <p>Burned-in subtitles are part of the picture by the time they reach you. The font, size and colour you set on the Apple TV in Settings, then Accessibility, then <a href="https://support.apple.com/guide/tv/change-subtitle-settings-atvb7d97de8b/tvos">Subtitles and Captioning</a> can't change text that has already been painted into every frame. Nor can you nudge the timing.</p>
+
+  <h2>How Beam handles subtitles</h2>
+  <p>Beam plays SRT, WebVTT, SSA and ASS as text, MP4 timed text, and PGS. You get timing controls and your own style, and Beam follows the subtitle style you set on your Apple TV. With Beam Pro you can download subtitles from OpenSubtitles. On tvOS 27, Beam can use generated subtitles.</p>
+  <p>With Beam Pro, your server sends the original file and your Apple TV does the work, so a movie plays as it is wherever Apple TV can show it. It works the same way with Plex, Jellyfin and Emby. Beam Pro is $3.99 a month, or $34.99 a year with a free first week. <a href="/#pricing">See everything it adds</a>.</p>
+
+  <h2>Questions</h2>
+  <div class="faq" style="margin-top:16px">
+    <details><summary>What's the difference between PGS and SRT?</summary><p>SRT is text: a line of dialogue and the time it appears. PGS is a picture of that line, lifted from the Blu-ray with the disc's own font and position. Picture subtitles look exactly like the disc; text subtitles can follow your own settings.</p></details>
+    <details><summary>Why does one film transcode and another doesn't?</summary><p>Their subtitle tracks are different. A film with an SRT track plays as it is; the same film ripped with only PGS subtitles makes the server work.</p></details>
+    <details><summary>If I turn subtitles off, does the transcoding stop?</summary><p>If the subtitles were the only reason, yes. The video and sound were already in a form your Apple TV could play.</p></details>
+    <details><summary>Can I turn PGS subtitles into SRT?</summary><p>Yes. Tools such as Subtitle Edit read the pictures with OCR and write an SRT, though you'll want to check the result for mistakes. Downloading an SRT for the film is often quicker.</p></details>
+    <details><summary>Does burning in cost me picture quality?</summary><p>Your server re-encodes the video to add the subtitles, so what reaches your TV is a new, converted copy rather than the one on your disk.</p></details>
+  </div>
+  <p class="small">Checked on December 27, 2026, against Plex's and Jellyfin's own documentation and Apple's subtitle settings. We make Beam. Spotted a mistake? Email <a href="mailto:support@beamosapp.com">support@beamosapp.com</a>.</p>
+
+  <h2>More about Beam</h2>
+  <ul>
+    <li><a href="jellyfin-apple-tv.html">Jellyfin on Apple TV</a></li>
+    <li><a href="emby-apple-tv.html">Emby on Apple TV</a></li>
+    <li><a href="plex-live-tv-apple-tv.html">Plex Live TV on Apple TV</a></li>
+    <li><a href="plex-truehd-apple-tv.html">Plex and TrueHD on Apple TV</a></li>
+    <li><a href="dolby-vision-profile-7-apple-tv.html">Dolby Vision profile 7 on Apple TV</a></li>
+    <li><a href="multiview-apple-tv.html">Multiview on Apple TV</a></li>
+    <li><a href="library-and-live-tv-apple-tv.html">Your library and Live TV in one app</a></li>
+    <li><a href="choose-apple-tv-player.html">How to choose an Apple TV player</a></li>
+  </ul>
+
+  <h2>Try Beam</h2>
+  <p>Get the free beta through TestFlight, and join the Discord to ask questions or report a problem.</p>
+  <div class="hero-actions" style="justify-content:flex-start;margin-top:20px">
+    <a class="btn btn-primary" href="https://discord.gg/WhHEwfcWh4" data-link="community">Join the Discord</a>
+    <a class="btn btn-ghost" href="https://testflight.apple.com/join/h7VmeSqz" data-link="testFlight">Try the free beta</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Logan Schaefer. Plex, Jellyfin, Emby and Apple TV are trademarks of their owners; Beam isn't affiliated with them.</span>
+    <nav aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://discord.gg/WhHEwfcWh4" data-link="community" data-soon-text="Discord (soon)">Discord</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
