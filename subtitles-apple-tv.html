@@ -74,14 +74,14 @@
   <ol>
     <li><strong>Pick a text track.</strong> Many rips carry an SRT next to the file or an SRT track inside the MKV alongside the PGS one. Choosing it is usually enough.</li>
     <li><strong>Change the burn-in setting.</strong> In Plex for Apple TV it's called Burn Subtitles, and it has three options: Always, Automatic and Only image formats. Automatic is the default, and it burns in complex ASS and SSA as well as the picture formats. <a href="https://support.plex.tv/articles/settings-plex-for-apple-tv/">Plex's own settings page lists all three</a>.</li>
-    <li><strong>Use a player that draws picture subtitles on the Apple TV.</strong> Then your server has nothing to re-encode, and your subtitle style still works.</li>
+    <li><strong>Use a player that draws picture subtitles on the Apple TV.</strong> Then your server has no subtitles to burn in.</li>
   </ol>
 
   <h2>Why your subtitle style stops working</h2>
   <p>Burned-in subtitles are part of the picture by the time they reach you. The font, size and colour you set on the Apple TV in Settings, then Accessibility, then <a href="https://support.apple.com/guide/tv/change-subtitle-settings-atvb7d97de8b/tvos">Subtitles and Captioning</a> can't change text that has already been painted into every frame. Nor can you nudge the timing.</p>
 
   <h2>How Beam handles subtitles</h2>
-  <p>Beam plays SRT, WebVTT, SSA and ASS as text, MP4 timed text, and PGS. You get timing controls and your own style, and Beam follows the subtitle style you set on your Apple TV. With Beam Pro you can download subtitles from OpenSubtitles. On tvOS 27, Beam can use generated subtitles.</p>
+  <p>Beam plays SRT, WebVTT, SSA and ASS as text, MP4 timed text, and PGS. You get timing controls, plus your own style on plain text subtitles, and Beam follows the subtitle style you set on your Apple TV. With Beam Pro you can download subtitles from OpenSubtitles. On tvOS 27, Beam can use generated subtitles.</p>
   <p>With Beam Pro, your server sends the original file and your Apple TV does the work, so a movie plays as it is wherever Apple TV can show it. It works the same way with Plex, Jellyfin and Emby. Beam Pro is $3.99 a month, or $34.99 a year with a free first week. <a href="/#pricing">See everything it adds</a>.</p>
 
   <h2>Questions</h2>
