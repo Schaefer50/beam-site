@@ -147,7 +147,7 @@
   <section id="join" class="join">
     <div class="head">
       <h2>Two rooms. One movie night.</h2>
-      <p class="lede">Start a film on one Apple TV, and another in your home shows a Join card on its Home screen. Choose it, and both play in step. Pause either one, and both pause.</p>
+      <p class="lede">With Join Another Apple TV, you start a film on one and another in your home shows a Join card on its Home screen. Choose it, and both play in step. There’s no code to type. Pause either one, and both pause.</p>
     </div>
     <div class="rooms">
       <figure class="room big"><div class="tv-set"><canvas width="960" height="540" role="img" aria-label="Sprite Fright playing on the living room TV"></canvas></div><div class="tv-stand" aria-hidden="true"><i></i><b></b><i></i></div><figcaption><span>Living Room</span><button class="play" type="button" aria-label="Play or pause from the living room">Play</button></figcaption></figure>
@@ -194,9 +194,9 @@
     <h2>Also in Beam</h2>
     <dl>
       <div><dt>Skip intros, recaps and credits</dt><dd>Beam uses the marks from your Plex server. <span class="pro">Beam Pro</span> also finds them on your Apple TV when your server has none.</dd></div>
-      <div id="collections"><dt>Collections that remember your place</dt><dd>Play All or Shuffle, stop when you like, and carry on later on Apple TV, iPhone or iPad. New in the TestFlight beta. <details class="how"><summary>How collections work</summary><p>Open a collection and choose Play All or Shuffle. If you stop part way, it waits in Continue Watching with your place, such as “3 of 12”. Choose it there to carry on, on any Apple TV, iPhone or iPad with the same iCloud account. Shuffle plays what you haven’t seen first. Beam keeps your five most recent collections.</p></details></dd></div>
+      <div id="collections"><dt>Collections that remember your place</dt><dd>Play All or Shuffle, stop when you like, and carry on later on Apple TV, iPhone or iPad with <span class="pro">Beam Pro</span>. New in the TestFlight beta. <details class="how"><summary>How collections work</summary><p>Open a collection and choose Play All or Shuffle. With <span class="pro">Beam Pro</span>, if you stop part way, it waits in Continue Watching with your place, such as “3 of 12”. Choose it there to carry on, on any Apple TV, iPhone or iPad with the same iCloud account. Shuffle plays what you haven’t seen first. Beam keeps your five most recent collections.</p></details></dd></div>
       <div><dt>Subtitles your way</dt><dd>Text and PGS subtitles with timing controls, and your own style on plain text ones. OpenSubtitles downloads with <span class="pro">Beam Pro</span>. Generated subtitles on tvOS 27. <a href="subtitles-apple-tv.html">Why subtitles make servers transcode</a></dd></div>
-      <div><dt>Watch Together</dt><dd>Share a code, then play, pause and seek in sync with friends on the same server. Everyone needs <span class="pro">Beam Pro</span>.</dd></div>
+      <div><dt>Watch Together</dt><dd>Share a code or QR code, then play, pause and seek in sync with a friend on the same server. Everyone needs <span class="pro">Beam Pro</span>.</dd></div>
       <div><dt>Siri and Top Shelf</dt><dd>Ask for a movie, a show or a channel by name. Continue Watching shows on the Apple TV Home Screen.</dd></div>
       <div><dt>Profiles</dt><dd>Each person gets their own Home and history, with PINs. More than one profile with <span class="pro">Beam Pro</span>.</dd></div>
       <div><dt>Music</dt><dd>Your Plex and Jellyfin music and playlists, at each track’s own sample rate.</dd></div>
@@ -225,7 +225,8 @@
       <div class="plan">
         <h3>Beam</h3>
         <p class="price">Free</p>
-        <p>One server and one profile. Plays your whole library, with your server converting what Apple TV can’t open. The Live TV guide and collections are included.</p>
+        <p>One server, one profile and one Live TV provider. Plays your whole library, with your server converting what Apple TV can’t open. Collections, Play All and Shuffle are included.</p>
+        <p>The Live TV guide and channels are included; some older-format (MPEG-2) channels need Beam Pro.</p>
       </div>
       <div class="plan">
         <h3>Beam Pro</h3>
@@ -238,10 +239,12 @@
           <li>Multiview and Listen on iPhone</li>
           <li>Join Another Apple TV (Apple TV only)</li>
           <li>Watch Together</li>
+          <li>Collections that remember your place</li>
           <li>Live TV rewind (Xtream Codes)</li>
-          <li>Unlimited servers and profiles</li>
+          <li>More than one server, profile or Live TV provider</li>
           <li>Apple TV, iPhone and iPad on one Apple Account</li>
         </ul>
+        <details class="how"><summary>Everything else in Beam Pro</summary><p><strong>Watching:</strong> a film beside Live TV, offers to play what’s on from your own library, intros and credits found by Beam itself, subtitle downloads, Audio Delay, AI Upscaling and theme music.</p><p><strong>Live TV:</strong> older-format (MPEG-2) channels from Xtream Codes.</p><p><strong>Your library:</strong> saved filtered collections, editing a title’s details (Plex, for the server’s owner), deleting from your server, requests, missing episodes and reporting issues.</p><p><strong>Your household:</strong> PINs, hidden libraries and household sharing.</p><p><strong>iPhone and iPad:</strong> downloads, CarPlay, and search by description, like “90s action with Keanu” (needs Apple Intelligence).</p></details>
       </div>
     </div>
     <div class="actions">
@@ -256,12 +259,12 @@
         <tr><th scope="row">Containers</th><td>MKV (including audio-only and cover-art releases), MP4, MOV, M4V, MPEG-TS (Live TV)</td></tr>
         <tr><th scope="row">Video</th><td>H.264 (AVC), H.265 (HEVC, including hev1), AV1 (8- and 10-bit), MPEG-2 and VC-1 via your server</td></tr>
         <tr><th scope="row">HDR</th><td>HDR10, HDR10+ (HEVC and AV1), HLG, Dolby Vision profiles 5 and 8, and profile 7 (UHD Blu-ray) converted to 8.1 on the fly (Dolby Vision with Beam Pro)</td></tr>
-        <tr><th scope="row">Audio</th><td>TrueHD, DTS, DTS-HD MA, AC3, E-AC3, AAC, FLAC, Opus, MP3, MP2, PCM</td></tr>
-        <tr><th scope="row">Subtitles</th><td>SRT, WebVTT, SSA/ASS (text), MP4 timed text, PGS, plus OpenSubtitles downloads</td></tr>
+        <tr><th scope="row">Audio</th><td>TrueHD, DTS, DTS-HD MA, AC3, E-AC3, AAC, FLAC, Opus, MP3, MP2, PCM (lossless surround with Beam Pro)</td></tr>
+        <tr><th scope="row">Subtitles</th><td>SRT, WebVTT, SSA/ASS (text), MP4 timed text, PGS, plus OpenSubtitles downloads with Beam Pro</td></tr>
         <tr><th scope="row">Media servers</th><td>Plex, Jellyfin, Emby</td></tr>
-        <tr><th scope="row">Live TV</th><td>Plex Live TV &amp; DVR (a tuner such as HDHomeRun in your Plex server); Live TV from your Jellyfin or Emby server; Xtream Codes accounts with XMLTV guide data</td></tr>
-        <tr><th scope="row">Requests</th><td>Overseerr, Jellyseerr</td></tr>
-        <tr><th scope="row">Requirements</th><td>Apple TV HD or Apple TV 4K with tvOS 18 or later; iPhone or iPad with iOS or iPadOS 18 or later. Larger Text and generated subtitles need tvOS 27; AI Upscaling needs a supported Apple TV 4K. AV1 plays up to 1080p in software, and up to 4K on Apple TV models with AV1 hardware. Listen on iPhone needs your iPhone on the same Wi-Fi as the Apple TV.</td></tr>
+        <tr><th scope="row">Live TV</th><td>Plex Live TV &amp; DVR (a tuner such as HDHomeRun in your Plex server); Live TV from your Jellyfin or Emby server; Xtream Codes with XMLTV guide data (one account free, more with Beam Pro; MPEG-2 channels need Beam Pro)</td></tr>
+        <tr><th scope="row">Requests</th><td>Overseerr, Jellyseerr (Beam Pro)</td></tr>
+        <tr><th scope="row">Requirements</th><td>Apple TV HD or Apple TV 4K with tvOS 18 or later; iPhone or iPad with iOS or iPadOS 18 or later. Larger Text and generated subtitles need tvOS 27; AI Upscaling needs Beam Pro and a supported Apple TV 4K. AV1 plays up to 1080p in software, and up to 4K on Apple TV models with AV1 hardware. Listen on iPhone needs Beam Pro and your iPhone on the same Wi-Fi as the Apple TV.</td></tr>
       </table>
   </section>
 
