@@ -33,11 +33,11 @@
 <div id="loaded" class="hidden">
 <p class="meta">This is your Apple TV's diagnostics from Beam. Add what happened, then send it through TestFlight.</p>
 
-<h2>What happened?</h2>
-<textarea id="note" placeholder="What were you doing, and what went wrong? If a file won't play, its format helps a lot."></textarea>
+<h2 id="note-label">What happened?</h2>
+<textarea id="note" aria-labelledby="note-label" placeholder="What were you doing, and what went wrong? If a file won't play, its format helps a lot."></textarea>
 
-<h2>Diagnostics</h2>
-<textarea id="report" readonly></textarea>
+<h2 id="report-label">Diagnostics</h2>
+<textarea id="report" aria-labelledby="report-label" readonly></textarea>
 
 <button id="send">Copy &amp; open TestFlight</button>
 <p class="status" id="status"></p>
