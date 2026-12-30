@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open-source software in Beam</title>
+<meta name="description" content="The open-source software Beam uses, its licenses, and the source code and changes for the parts under the LGPL.">
+<link rel="canonical" href="https://beamosapp.com/open-source.html">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p class="back"><a href="./">Beam</a></p>
+<h1>Open-source software in Beam</h1>
+<p class="meta">Covers Beam 1.0 and the TestFlight betas from build 373 on. Where they use different versions, both are listed.</p>
+
+<p>Beam plays more kinds of files because of the work of these projects. Thank you to everyone who builds them. Their licenses are linked below.</p>
+
+<h2>Video, sound and streaming</h2>
+<ul>
+<li><strong><a href="https://ffmpeg.org">FFmpeg</a> 9.0.2 (Beam 1.0) and 9.0.3 (beta)</strong> decodes DTS, TrueHD, AAC and Opus sound and MPEG-2 and VC-1 video. <a href="open-source/LICENSE-FFmpeg-LGPL-2.1.txt">GNU LGPL 2.1</a>. Beam changes it; see below.</li>
+<li><strong><a href="https://code.videolan.org/videolan/dav1d">dav1d</a> 1.5.4 (Beam 1.0 and beta build 373) and 1.6.0 (from beta build 374)</strong> decodes AV1 video. Copyright © 2018-2025, VideoLAN and dav1d authors. <a href="open-source/LICENSE-dav1d-BSD-2.txt">BSD 2-Clause</a>.</li>
+<li><strong><a href="https://github.com/swhitty/FlyingFox">FlyingFox</a> 0.27.1 (Beam 1.0) and 0.29.0 (beta)</strong> runs Beam's local streaming cache. Copyright (c) 2022 Simon Whitty. <a href="open-source/LICENSE-FlyingFox-MIT.txt">MIT</a>.</li>
+<li><strong><a href="https://github.com/superuser404notfound/LibTrueHD">LibTrueHD</a> 3.1.0</strong> (Apple TV) is a TrueHD decoder used in beta testing. Copyright (c) 2026 Quick104 and Vincent Herbst. <a href="open-source/LICENSE-LibTrueHD-MIT.txt">MIT</a>. It contains the truehd and oamd crates by Rainbaby and the truehdd contributors, under the <a href="open-source/LICENSE-LibTrueHD-Apache-2.0.txt">Apache License 2.0</a>. Read its <a href="open-source/NOTICE-LibTrueHD.txt">full notice</a>.</li>
+</ul>
+
+<h2>Subtitles</h2>
+<ul>
+<li><strong><a href="https://github.com/libass/libass">libass</a> 0.17.5</strong> draws styled subtitles. <a href="open-source/LICENSE-libass.txt">ISC</a>.</li>
+<li><strong><a href="https://freetype.org">FreeType</a> 2.15.0</strong> draws the letters. Portions of this software are copyright © 2025 The FreeType Project (www.freetype.org). All rights reserved. <a href="open-source/LICENSE-freetype.txt">FreeType License</a>.</li>
+<li><strong><a href="https://github.com/harfbuzz/harfbuzz">HarfBuzz</a> 15.2.0</strong> shapes the text. <a href="open-source/LICENSE-harfbuzz.txt">MIT</a>.</li>
+<li><strong><a href="https://github.com/fribidi/fribidi">FriBidi</a> 1.0.18</strong> handles text that reads right to left. <a href="open-source/LICENSE-fribidi-LGPL-2.1.txt">GNU LGPL 2.1</a>.</li>
+</ul>
+
+<h2>Source code and changes</h2>
+<p>FFmpeg and FriBidi are under the GNU Lesser General Public License. It gives you the right to have their source, change it, and use your own version. Beam keeps FFmpeg, and the libass library that contains FriBidi, as separate frameworks, so each can be replaced with one you build yourself.</p>
+
+<h3>FFmpeg</h3>
+<p>Beam uses the 9.0.2 and 9.0.3 releases with these changes:</p>
+<ul>
+<li><a href="open-source/dca-xll-x-heights.patch">dca-xll-x-heights.patch</a> adds an option to the DTS decoder, from <a href="https://github.com/superuser404notfound/FFmpegBuild">FFmpegBuild</a>. The option is used only in beta testing and is off in the App Store version. In every build.</li>
+<li><a href="open-source/vc1-aarch64-inverse-transform-overflow.patch">vc1-aarch64-inverse-transform-overflow.patch</a> is FFmpeg's own fix for wrong pixels at bright edges in VC-1 video. From beta build 374.</li>
+<li><a href="open-source/crc-aarch64-lgpl-header.patch">crc-aarch64-lgpl-header.patch</a> is FFmpeg's own correction of the license text in one file. From beta build 374.</li>
+</ul>
+<p>To build the same libraries, you need the source for <a href="open-source/ffmpeg-9.0.2.tar.xz">FFmpeg 9.0.2</a> or <a href="open-source/ffmpeg-9.0.3.tar.xz">9.0.3</a>, the changes above and <a href="open-source/build-ffmpeg.sh">our build script</a>. Put the source in a folder named <code>src</code> and the changes in one named <code>patches</code>, both beside the script, and set <code>VERSION</code> in the script to the release you use.</p>
+
+<h3>FriBidi, inside libass</h3>
+<p>Beam doesn't change either one. To build the same library, you need our <a href="open-source/build-libass.sh">build script</a> and four sources: <a href="open-source/libass-0.17.5.tar.xz">libass</a>, <a href="open-source/fribidi-1.0.18.tar.xz">FriBidi</a>, <a href="open-source/harfbuzz-15.2.0.tar.xz">HarfBuzz</a> and <a href="open-source/freetype-2.15.0.tar.xz">FreeType</a>. Put the sources in a folder named <code>src</code> beside the script.</p>
+
+<h2>Contact</h2>
+<p>Something missing, or a question about a license? Email <a href="mailto:support@beamosapp.com">support@beamosapp.com</a>.</p>
+
+<p class="meta">Dolby and TrueHD are trademarks of Dolby Laboratories. DTS is a trademark of DTS, Inc. Beam isn't affiliated with or endorsed by them.</p>
+</main>
+</body>
+</html>
